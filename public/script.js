@@ -1,6 +1,6 @@
 function iniciarSimulador() {
     let nome = prompt("Qual é o seu nome?");
-    if (!nome) return; // Cancela se o usuário fechar o prompt
+    if (!nome) return; 
 
     let rendaInput = prompt("Informe sua renda mensal:");
     while (isNaN(Number(rendaInput)) || rendaInput === "" || rendaInput === null) {
@@ -50,6 +50,5 @@ function iniciarSimulador() {
     alert(resultado);
     console.log(resultado);
     
-    // Atualiza o texto na tela também para ficar mais profissional
     document.getElementById("instrucao").innerText = "Simulação concluída! Veja o resultado no alerta.";
 }
